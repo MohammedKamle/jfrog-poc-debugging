@@ -1,0 +1,30 @@
+{
+  "name": "ndtv-demo-node-project",
+  "version": "1.0.0",
+  "description": "Demo Node.js project with clean, vulnerability-free dependencies",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "lint": "biome check src/",
+    "lint:fix": "biome check --write src/",
+    "format": "biome format --write src/",
+    "audit": "npm audit"
+  },
+  "keywords": ["node", "express", "api"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "pino": "^10.3.1",
+    "pino-http": "^11.0.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.3",
+    "nodemon": "^3.1.13"
+  }
+}
